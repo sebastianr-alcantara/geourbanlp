@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            animate,
+            animateTransform {
+                display: none;
+            }
+        }
+    </style>
+    <defs>
+        <linearGradient id="shell" x1="31" y1="25" x2="88" y2="104" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#E1ECEB"/>
+            <stop offset="1" stop-color="#B9CED1"/>
+        </linearGradient>
+        <linearGradient id="visor" x1="42" y1="32" x2="78" y2="66" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#26394A"/>
+            <stop offset="1" stop-color="#344B5C"/>
+        </linearGradient>
+    </defs>
+    <ellipse cx="60" cy="116" rx="22" ry="3" fill="#718B91" opacity=".2">
+        <animate attributeName="rx" values="22;17;22" dur="2.8s" repeatCount="indefinite"/>
+    </ellipse>
+    <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="2.8s" repeatCount="indefinite"/>
+        <path d="M36 67c-9 1-17 5-23 12-5 6-8 13-9 21 10-2 18-6 24-12 7-7 9-14 8-21Zm48 0c9 1 17 5 23 12 5 6 8 13 9 21-10-2-18-6-24-12-7-7-9-14-8-21Z" fill="#C5DADD" stroke="#91B7BC" stroke-linejoin="round" stroke-width="1.5"/>
+        <path d="M60 14c-18 0-30 13-30 31v34c0 19 12 31 30 31s30-12 30-31V45c0-18-12-31-30-31Z" fill="url(#shell)"/>
+        <ellipse cx="60" cy="49" rx="22" ry="17" fill="url(#visor)"/>
+        <circle cx="51" cy="49" r="3.5" fill="#9DE0D4"/>
+        <circle cx="69" cy="49" r="3.5" fill="#9DE0D4"/>
+    </g>
+</svg>

@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../shared/css/messages.css">
     <link rel="stylesheet" href="m-habilitacion-urbana.css">
     <link rel="stylesheet" href="../../shared/css/dark.css">
+    <link rel="stylesheet" href="../../shared/css/ia-assistant/assistant-panel.css">
 </head>
 <body>
     <div class="viewer">
@@ -287,7 +288,67 @@
             <main class="map-container">
                 <div id="map" class="map"></div>
                 <div id="cesium-map" class="cesium-map" aria-label="Mapa tridimensional de Perú" hidden></div>
+                <div class="ia-assistant-widget" data-html2canvas-ignore>
+                    <aside id="ia-assistant-window" class="ia-assistant__window" role="dialog" aria-labelledby="ia-assistant-title" hidden>
+                        <div class="ia-assistant__body">
+                            <div class="ia-assistant__workspace">
+                                <button id="ia-assistant-pet" class="ia-assistant__pet" type="button" aria-label="Mover T.A.L.I.A. usando el ratón o las flechas del teclado" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight" aria-describedby="ia-assistant-pet-hint">
+                                    <img src="../../assets/icons/talia-pet.svg" alt="" draggable="false">
+                                    <span id="ia-assistant-pet-hint" class="ia-assistant__pet-hint">Mover T.A.L.I.A.</span>
+                                </button>
+
+                                <div class="ia-assistant__prompt-area">
+                                    <div class="ia-assistant__identity">
+                                        <button id="ia-assistant-close" class="ia-assistant__close" type="button" aria-label="Cerrar T.A.L.I.A.">
+                                            <span class="material-icons" aria-hidden="true">close</span>
+                                        </button>
+                                        <div>
+                                            <h2 id="ia-assistant-title" aria-label="T.A.L.I.A.: Tecnología para el Análisis y Localización con Inteligencia Artificial" title="Tecnología para el Análisis y Localización con Inteligencia Artificial">T.A.L.I.A.</h2>
+                                            <span>Asistente inmobiliario</span>
+                                        </div>
+                                    </div>
+                                    <label for="ia-assistant-prompt">¿Qué quieres explorar?</label>
+                                    <form id="ia-assistant-form" class="ia-assistant__form">
+                                        <textarea id="ia-assistant-prompt" class="ia-assistant__prompt" rows="3" placeholder="Pregunta sobre terrenos, normativa o entorno..." aria-label="Escribe una consulta inmobiliaria"></textarea>
+                                        <div class="ia-assistant__composer-footer">
+                                            <span class="ia-assistant__privacy-note">Vista conceptual · sin conexión a IA</span>
+                                            <button class="ia-assistant__send" type="submit" aria-label="Enviar consulta de ejemplo">
+                                                <span class="material-icons" aria-hidden="true">arrow_upward</span>
+                                            </button>
+                                        </div>
+                                    </form>
+                                    <p id="ia-assistant-demo-note" class="ia-assistant__demo-note" role="status" aria-live="polite">Escribe una consulta para ver el concepto. No se conecta a IA ni a datos.</p>
+                                </div>
+                            </div>
+
+                            <details class="ia-assistant__answer-details">
+                                <summary>
+                                    <span>Respuesta de ejemplo</span>
+                                    <span class="ia-assistant__example-tag">Ilustrativa</span>
+                                    <span class="material-icons ia-assistant__expand-icon" aria-hidden="true">expand_more</span>
+                                </summary>
+                                <div class="ia-assistant__answer-content">
+                                    <p>En una futura versión, el asistente podría identificar predios con mayor superficie, acceso vial y compatibilidad urbana.</p>
+                                    <div class="ia-assistant__answer-highlight">
+                                        <strong>Ejemplo de resultado</strong>
+                                        <span>3 predios potenciales · Datos ficticios</span>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </aside>
+
+                </div>
                 <nav id="map-tools-toolbar" class="map-tools-toolbar" aria-label="Herramientas del mapa" data-html2canvas-ignore>
+                    <button id="ia-assistant-launcher" class="map-tool-button ia-assistant__launcher" type="button" title="T.A.L.I.A." aria-haspopup="dialog" aria-expanded="false" aria-controls="ia-assistant-window" aria-label="Abrir T.A.L.I.A.">
+                        <svg class="ia-assistant__launcher-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path class="ia-assistant__launcher-icon-arm" d="M5.1 13.7c-1.6.1-2.8.7-3.5 1.7-.8 1.1-.9 2.4-1 3.9 1.7-.4 3-1 3.8-2 1-1 1.2-2.2.7-3.6Zm13.8 0c1.6.1 2.8.7 3.5 1.7.8 1.1.9 2.4 1 3.9-1.7-.4-3-1-3.8-2-1-1-1.2-2.2-.7-3.6Z"/>
+                            <path class="ia-assistant__launcher-icon-shell" d="M12 6.4c-4.3 0-7.5 3.2-7.5 7.4v.9c0 3.7 3.2 6.4 7.5 6.4s7.5-2.7 7.5-6.4v-.9c0-4.2-3.2-7.4-7.5-7.4Z"/>
+                            <path class="ia-assistant__launcher-icon-visor" d="M7.1 10.9c0-1.1.9-2 2-2h5.8c1.1 0 2 .9 2 2v3.2c0 1.1-.9 2-2 2H9.1c-1.1 0-2-.9-2-2v-3.2Z"/>
+                            <circle class="ia-assistant__launcher-icon-eye" cx="10.1" cy="12.2" r=".8"/>
+                            <circle class="ia-assistant__launcher-icon-eye" cx="13.9" cy="12.2" r=".8"/>
+                        </svg>
+                    </button>
                     <button id="btn-toggle-timeline-panel" class="map-tool-button" type="button" title="Mostrar línea de tiempo" aria-label="Mostrar línea de tiempo" aria-pressed="false">
                         <span class="material-icons" aria-hidden="true">date_range</span>
                     </button>
@@ -381,6 +442,7 @@
     <script src="../../shared/js/messages.js"></script>
     <script src="../../shared/js/location.js"></script>
     <script src="../../shared/js/markup.js"></script>
+    <script src="../../shared/js/ia-assistant/assistant-panel.js"></script>
     <script src="m-habilitacion-urbana.js"></script>
     <script src="../../shared/js/demo-profile.js"></script>
 </body>
