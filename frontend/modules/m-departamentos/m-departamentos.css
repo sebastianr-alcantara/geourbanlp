@@ -49,6 +49,14 @@ body {
     display: none;
 }
 
+[data-theme="dark"] .departments-logo-light {
+    display: none;
+}
+
+[data-theme="dark"] .departments-logo-dark {
+    display: block;
+}
+
 .departments-title {
     display: flex;
     flex-direction: column;

@@ -503,7 +503,7 @@ body {
 }
 
 [data-theme="dark"] .admin-app > .admin-layout > .admin-main .button.button-primary {
-    color: #0D1822;
+    color: var(--colour-on-primary);
 }
 
 .admin-app > .admin-layout > .admin-main .button.button-primary:hover {

@@ -869,7 +869,7 @@ button {
 [data-theme="dark"]
 .viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .panel-primary {
     color:
-        #17324D;
+        var(--colour-on-primary);
 }
 
 

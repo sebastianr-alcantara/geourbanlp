@@ -39,10 +39,6 @@
 .message-icon--warning { color: var(--warning, #8A5A27); }
 .message-icon--error { color: var(--danger, #B65454); }
 
-[data-theme="dark"] .message-icon--success { color: #7FAF9F; }
-[data-theme="dark"] .message-icon--warning { color: #F3C37A; }
-[data-theme="dark"] .message-icon--error { color: #E08B8B; }
-
 .message-copy {
     min-width: 0;
     overflow-wrap: anywhere;

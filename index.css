@@ -267,7 +267,7 @@ select {
     max-width: 25rem;
     margin: 0;
 
-    color: var(--colour-text-inverse);
+    color: #FFFFFF;
 
     font-size: 2rem;
     font-weight: var(--font-weight-semibold);
@@ -448,11 +448,11 @@ select {
 /* ===================== */
 
 [data-theme="dark"] .login .login-brand {
-    background-color: #0B1C2B;
+    background-color: var(--colour-primary-900);
 }
 
 [data-theme="dark"] .login .login-brand .login-brand-content .login-brand-description p {
-    color: #B7CED3;
+    color: var(--colour-primary-200);
 }
 
 /* ===================== */
