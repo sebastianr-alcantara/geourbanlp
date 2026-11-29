@@ -8,66 +8,66 @@
     pointer-events: none;
 }
 
-.ia-assistant__launcher {
+.ia-assistant-launcher {
     cursor: pointer;
     pointer-events: auto;
 }
 
-.ia-assistant__launcher-icon {
+.ia-assistant-launcher-icon {
     display: block;
     width: 1.65rem;
     height: 1.65rem;
     pointer-events: none;
 }
 
-.ia-assistant__launcher-icon-shell {
+.ia-assistant-launcher-icon-shell {
     fill: var(--colour-primary);
 }
 
-.ia-assistant__launcher-icon-visor {
+.ia-assistant-launcher-icon-visor {
     fill: var(--colour-surface-secondary);
 }
 
-.ia-assistant__launcher-icon-arm {
+.ia-assistant-launcher-icon-arm {
     fill: var(--colour-primary);
 }
 
-.ia-assistant__launcher-icon-eye {
+.ia-assistant-launcher-icon-eye {
     fill: var(--colour-primary);
 }
 
-.ia-assistant__launcher:focus-visible,
-.ia-assistant__close:focus-visible,
-.ia-assistant__pet:focus-visible,
-.ia-assistant__send:focus-visible,
-.ia-assistant__answer-details summary:focus-visible {
+.ia-assistant-launcher:focus-visible,
+.ia-assistant-close:focus-visible,
+.ia-assistant-pet:focus-visible,
+.ia-assistant-send:focus-visible,
+.ia-assistant-answer-details summary:focus-visible {
     outline: 2px solid var(--colour-accent);
     outline-offset: 2px;
 }
 
-.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant__launcher[aria-expanded="true"] {
+.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant-launcher[aria-expanded="true"] {
     border-color: var(--colour-primary);
     background: var(--colour-primary);
     color: var(--colour-on-primary, #FFFFFF);
 }
 
-.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant__launcher[aria-expanded="true"] .ia-assistant__launcher-icon-shell {
+.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant-launcher[aria-expanded="true"] .ia-assistant-launcher-icon-shell {
     fill: var(--colour-on-primary, #FFFFFF);
 }
 
-.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant__launcher[aria-expanded="true"] .ia-assistant__launcher-icon-visor {
+.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant-launcher[aria-expanded="true"] .ia-assistant-launcher-icon-visor {
     fill: var(--colour-primary);
 }
 
-.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant__launcher[aria-expanded="true"] .ia-assistant__launcher-icon-arm {
+.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant-launcher[aria-expanded="true"] .ia-assistant-launcher-icon-arm {
     fill: var(--colour-on-primary, #FFFFFF);
 }
 
-.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant__launcher[aria-expanded="true"] .ia-assistant__launcher-icon-eye {
+.viewer .viewer-body .map-container .map-tools-toolbar .ia-assistant-launcher[aria-expanded="true"] .ia-assistant-launcher-icon-eye {
     fill: var(--colour-on-primary, #FFFFFF);
 }
 
-.ia-assistant__window {
+.ia-assistant-window {
     box-sizing: border-box;
     display: flex;
     max-height: 32rem;
@@ -81,11 +81,11 @@
     pointer-events: auto;
 }
 
-.ia-assistant__window[hidden] {
+.ia-assistant-window[hidden] {
     display: none;
 }
 
-.ia-assistant__close {
+.ia-assistant-close {
     display: grid;
     width: 1.55rem;
     height: 1.55rem;
@@ -98,35 +98,35 @@
     cursor: pointer;
 }
 
-.ia-assistant__close:hover {
+.ia-assistant-close:hover {
     border-color: var(--colour-border-subtle);
     background: var(--colour-surface);
 }
 
-.ia-assistant__identity {
+.ia-assistant-identity {
     display: flex;
     align-items: center;
     gap: 0.35rem;
 }
 
-.ia-assistant__identity h2 {
+.ia-assistant-identity h2 {
     margin: 0;
     color: var(--colour-text-primary);
     font-size: 0.75rem;
 }
 
-.ia-assistant__identity div {
+.ia-assistant-identity div {
     display: flex;
     flex-direction: column;
     gap: 0.05rem;
 }
 
-.ia-assistant__identity span {
+.ia-assistant-identity span {
     color: var(--colour-text-tertiary);
     font-size: 0.54rem;
 }
 
-.ia-assistant__body {
+.ia-assistant-body {
     display: flex;
     min-height: 0;
     flex-direction: column;
@@ -135,14 +135,14 @@
     padding: 0.85rem;
 }
 
-.ia-assistant__workspace {
+.ia-assistant-workspace {
     display: grid;
     grid-template-columns: 5rem minmax(0, 1fr);
     align-items: start;
     gap: 0.75rem;
 }
 
-.ia-assistant__pet {
+.ia-assistant-pet {
     display: flex;
     min-width: 0;
     flex-direction: column;
@@ -160,12 +160,12 @@
     user-select: none;
 }
 
-.ia-assistant__pet:active,
-.ia-assistant__pet.is-dragging {
+.ia-assistant-pet:active,
+.ia-assistant-pet.is-dragging {
     cursor: grabbing;
 }
 
-.ia-assistant__pet img {
+.ia-assistant-pet img {
     display: block;
     width: 4.5rem;
     height: 4.5rem;
@@ -174,23 +174,23 @@
     user-select: none;
 }
 
-.ia-assistant__pet-hint {
+.ia-assistant-pet-hint {
     display: block;
 }
 
-.ia-assistant__prompt-area {
+.ia-assistant-prompt-area {
     display: grid;
     min-width: 0;
     gap: 0.4rem;
 }
 
-.ia-assistant__prompt-area > label {
+.ia-assistant-prompt-area > label {
     color: var(--colour-text-primary);
     font-size: 0.72rem;
     font-weight: 700;
 }
 
-.ia-assistant__form {
+.ia-assistant-form {
     display: grid;
     gap: 0.4rem;
     padding: 0.5rem;
@@ -200,7 +200,7 @@
     box-shadow: var(--shadow-sm);
 }
 
-.ia-assistant__prompt {
+.ia-assistant-prompt {
     width: 100%;
     min-height: 4.5rem;
     resize: vertical;
@@ -212,24 +212,24 @@
     font-size: 0.67rem;
 }
 
-.ia-assistant__prompt::placeholder {
+.ia-assistant-prompt::placeholder {
     color: var(--colour-text-tertiary);
 }
 
-.ia-assistant__composer-footer {
+.ia-assistant-composer-footer {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.4rem;
 }
 
-.ia-assistant__privacy-note {
+.ia-assistant-privacy-note {
     color: var(--colour-text-tertiary);
     font-size: 0.5rem;
     line-height: 1.4;
 }
 
-.ia-assistant__send {
+.ia-assistant-send {
     display: inline-flex;
     width: 1.9rem;
     height: 1.9rem;
@@ -243,7 +243,7 @@
     cursor: pointer;
 }
 
-.ia-assistant__demo-note {
+.ia-assistant-demo-note {
     min-height: 1rem;
     margin: 0;
     color: var(--colour-text-tertiary);
@@ -251,14 +251,14 @@
     line-height: 1.4;
 }
 
-.ia-assistant__answer-details {
+.ia-assistant-answer-details {
     overflow: hidden;
     border: 1px solid var(--colour-border-subtle);
     border-radius: var(--radius-md);
     background: var(--colour-surface-secondary);
 }
 
-.ia-assistant__answer-details summary {
+.ia-assistant-answer-details summary {
     display: flex;
     min-height: 2.75rem;
     align-items: center;
@@ -271,11 +271,11 @@
     list-style: none;
 }
 
-.ia-assistant__answer-details summary::-webkit-details-marker {
+.ia-assistant-answer-details summary::-webkit-details-marker {
     display: none;
 }
 
-.ia-assistant__example-tag {
+.ia-assistant-example-tag {
     padding: 0.18rem 0.35rem;
     border-radius: 999px;
     background: var(--colour-surface);
@@ -284,17 +284,17 @@
     font-weight: 600;
 }
 
-.ia-assistant__expand-icon {
+.ia-assistant-expand-icon {
     margin-left: auto;
     color: var(--colour-text-tertiary);
     transition: transform 160ms ease;
 }
 
-.ia-assistant__answer-details[open] .ia-assistant__expand-icon {
+.ia-assistant-answer-details[open] .ia-assistant-expand-icon {
     transform: rotate(180deg);
 }
 
-.ia-assistant__answer-content {
+.ia-assistant-answer-content {
     padding: 0 0.7rem 0.7rem;
     border-top: 1px solid var(--colour-border-subtle);
     color: var(--colour-text-secondary);
@@ -302,11 +302,11 @@
     line-height: 1.5;
 }
 
-.ia-assistant__answer-content > p {
+.ia-assistant-answer-content > p {
     margin: 0.65rem 0;
 }
 
-.ia-assistant__answer-highlight {
+.ia-assistant-answer-highlight {
     display: flex;
     flex-direction: column;
     gap: 0.1rem;
@@ -315,30 +315,30 @@
     background: var(--colour-surface);
 }
 
-.ia-assistant__answer-highlight strong {
+.ia-assistant-answer-highlight strong {
     color: var(--colour-primary);
     font-size: 0.63rem;
 }
 
-.ia-assistant__answer-highlight span {
+.ia-assistant-answer-highlight span {
     color: var(--colour-text-tertiary);
     font-size: 0.58rem;
 }
 
 @media (max-width: 520px) {
-    .ia-assistant__workspace {
+    .ia-assistant-workspace {
         grid-template-columns: 4.25rem minmax(0, 1fr);
         gap: 0.5rem;
     }
 
-    .ia-assistant__pet img {
+    .ia-assistant-pet img {
         width: 3.5rem;
         height: 3.5rem;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .ia-assistant__expand-icon {
+    .ia-assistant-expand-icon {
         transition: none;
     }
 }

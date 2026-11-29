@@ -14,7 +14,7 @@
     const prompt = widget.querySelector("#ia-assistant-prompt");
     const form = widget.querySelector("#ia-assistant-form");
     const demoNote = widget.querySelector("#ia-assistant-demo-note");
-    const answerDetails = widget.querySelector(".ia-assistant__answer-details");
+    const answerDetails = widget.querySelector(".ia-assistant-answer-details");
     let activePointerId = null;
     let dragOffsetX = 0;
     let dragOffsetY = 0;
