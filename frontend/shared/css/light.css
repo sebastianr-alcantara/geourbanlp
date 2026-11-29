@@ -3,6 +3,12 @@
 
     --colour-primary: #17324D;
     --colour-primary-hover: #21445F;
+    --colour-primary-active: #10283D;
+    --colour-primary-200: #C6CBD3;
+    --colour-primary-500: #547C8A;
+    --colour-primary-900: #10283D;
+    --colour-on-primary: #FFFFFF;
+    --colour-secondary: #547C8A;
     --colour-accent: #C47D55;
     --colour-background: #F4F6F7;
     --colour-surface: #FFFFFF;
@@ -11,10 +17,21 @@
     --colour-text-primary: #17324D;
     --colour-text-secondary: #536875;
     --colour-text-tertiary: #81909A;
+    --colour-text-inverse: #FFFFFF;
     --colour-border: #D9E1E5;
     --colour-border-subtle: #E8EDEF;
+    --colour-border-strong: #BAC7CD;
     --colour-success: #3F746C;
     --colour-danger: #B65454;
+    --colour-focus: #547C8A;
+    --colour-selection: #B7CED3;
+    --warning: #8A5A27;
+    --warning-surface: #FFF4E4;
+
+    --shadow-sm: 0 1px 2px rgb(23 50 77 / 5%);
+    --shadow-md: 0 6px 20px rgb(23 50 77 / 8%);
+    --shadow-lg: 0 12px 30px rgb(23 50 77 / 12%);
+    --shadow: 0 8px 24px rgb(23 50 77 / 8%);
 
     --primary: var(--colour-primary);
     --primary-hover: var(--colour-primary-hover);

@@ -80,13 +80,13 @@
 }
 
 .message-button--primary {
-    border-color: #17324D;
-    background: #17324D;
-    color: #FFFFFF;
+    border-color: var(--colour-primary);
+    background: var(--colour-primary);
+    color: var(--colour-on-primary);
 }
 
 .message-button--primary:hover {
-    background: #21445F;
+    background: var(--colour-primary-hover);
 }
 
 .message-button--secondary {

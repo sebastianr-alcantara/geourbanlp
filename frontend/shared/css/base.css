@@ -1,0 +1,44 @@
+:root {
+    --font-family:
+        "Century Gothic",
+        "Avenir Next",
+        "Segoe UI",
+        sans-serif;
+
+    --font-size-sm: 0.6875rem;
+    --font-size-base: 0.75rem;
+    --font-size-lg: 0.8125rem;
+    --font-size-3xl: 1.25rem;
+    --font-size-4xl: 1.75rem;
+
+    --font-weight-regular: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --line-height-tight: 1.15;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.65;
+
+    --spacing-2: 0.5rem;
+    --spacing-3: 0.75rem;
+    --spacing-4: 1rem;
+    --spacing-5: 1.25rem;
+    --spacing-6: 1.5rem;
+    --spacing-8: 2rem;
+    --spacing-10: 2.5rem;
+    --spacing-12: 3rem;
+
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+}
+
+html {
+    font-family: var(--font-family);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}

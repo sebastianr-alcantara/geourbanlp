@@ -49,8 +49,4 @@
     --shadow-md: 0 6px 20px rgb(0 0 0 / 30%);
     --shadow-lg: 0 12px 30px rgb(0 0 0 / 38%);
     --shadow: 0 8px 24px rgb(0 0 0 / 32%);
-
-    --module-urban: #9BAAB5;
-    --module-departments: #A7AFC3;
-    --module-admin: #D99A75;
 }
