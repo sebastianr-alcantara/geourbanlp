@@ -109,6 +109,4506 @@
           [-76.82, -12.10]
         ]]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-005",
+        "nombre": "Lote demostrativo - Lurin 001",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-01-01",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.901,
+              -12.302
+            ],
+            [
+              -76.8995,
+              -12.302
+            ],
+            [
+              -76.8995,
+              -12.3005
+            ],
+            [
+              -76.901,
+              -12.3005
+            ],
+            [
+              -76.901,
+              -12.302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-006",
+        "nombre": "Lote demostrativo - Lurin 002",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-01-03",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8992,
+              -12.302
+            ],
+            [
+              -76.8977,
+              -12.302
+            ],
+            [
+              -76.8977,
+              -12.3005
+            ],
+            [
+              -76.8992,
+              -12.3005
+            ],
+            [
+              -76.8992,
+              -12.302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-007",
+        "nombre": "Lote demostrativo - Lurin 003",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-01-05",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8974,
+              -12.302
+            ],
+            [
+              -76.8959,
+              -12.302
+            ],
+            [
+              -76.8959,
+              -12.3005
+            ],
+            [
+              -76.8974,
+              -12.3005
+            ],
+            [
+              -76.8974,
+              -12.302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-008",
+        "nombre": "Lote demostrativo - Lurin 004",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-01-07",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8956,
+              -12.302
+            ],
+            [
+              -76.8941,
+              -12.302
+            ],
+            [
+              -76.8941,
+              -12.3005
+            ],
+            [
+              -76.8956,
+              -12.3005
+            ],
+            [
+              -76.8956,
+              -12.302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-009",
+        "nombre": "Lote demostrativo - Lurin 005",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-01-09",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8938,
+              -12.302
+            ],
+            [
+              -76.8923,
+              -12.302
+            ],
+            [
+              -76.8923,
+              -12.3005
+            ],
+            [
+              -76.8938,
+              -12.3005
+            ],
+            [
+              -76.8938,
+              -12.302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-010",
+        "nombre": "Lote demostrativo - Lurin 006",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-01-11",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.901,
+              -12.3002
+            ],
+            [
+              -76.8995,
+              -12.3002
+            ],
+            [
+              -76.8995,
+              -12.2987
+            ],
+            [
+              -76.901,
+              -12.2987
+            ],
+            [
+              -76.901,
+              -12.3002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-011",
+        "nombre": "Lote demostrativo - Lurin 007",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-01-13",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8992,
+              -12.3002
+            ],
+            [
+              -76.8977,
+              -12.3002
+            ],
+            [
+              -76.8977,
+              -12.2987
+            ],
+            [
+              -76.8992,
+              -12.2987
+            ],
+            [
+              -76.8992,
+              -12.3002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-012",
+        "nombre": "Lote demostrativo - Lurin 008",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-01-15",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8974,
+              -12.3002
+            ],
+            [
+              -76.8959,
+              -12.3002
+            ],
+            [
+              -76.8959,
+              -12.2987
+            ],
+            [
+              -76.8974,
+              -12.2987
+            ],
+            [
+              -76.8974,
+              -12.3002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-013",
+        "nombre": "Lote demostrativo - Lurin 009",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-01-17",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8956,
+              -12.3002
+            ],
+            [
+              -76.8941,
+              -12.3002
+            ],
+            [
+              -76.8941,
+              -12.2987
+            ],
+            [
+              -76.8956,
+              -12.2987
+            ],
+            [
+              -76.8956,
+              -12.3002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-014",
+        "nombre": "Lote demostrativo - Lurin 010",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-01-19",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8938,
+              -12.3002
+            ],
+            [
+              -76.8923,
+              -12.3002
+            ],
+            [
+              -76.8923,
+              -12.2987
+            ],
+            [
+              -76.8938,
+              -12.2987
+            ],
+            [
+              -76.8938,
+              -12.3002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-015",
+        "nombre": "Lote demostrativo - Lurin 011",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-01-21",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.901,
+              -12.2984
+            ],
+            [
+              -76.8995,
+              -12.2984
+            ],
+            [
+              -76.8995,
+              -12.2969
+            ],
+            [
+              -76.901,
+              -12.2969
+            ],
+            [
+              -76.901,
+              -12.2984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-016",
+        "nombre": "Lote demostrativo - Lurin 012",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-01-23",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8992,
+              -12.2984
+            ],
+            [
+              -76.8977,
+              -12.2984
+            ],
+            [
+              -76.8977,
+              -12.2969
+            ],
+            [
+              -76.8992,
+              -12.2969
+            ],
+            [
+              -76.8992,
+              -12.2984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-017",
+        "nombre": "Lote demostrativo - Lurin 013",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-01-25",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8974,
+              -12.2984
+            ],
+            [
+              -76.8959,
+              -12.2984
+            ],
+            [
+              -76.8959,
+              -12.2969
+            ],
+            [
+              -76.8974,
+              -12.2969
+            ],
+            [
+              -76.8974,
+              -12.2984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-018",
+        "nombre": "Lote demostrativo - Lurin 014",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-01-27",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8956,
+              -12.2984
+            ],
+            [
+              -76.8941,
+              -12.2984
+            ],
+            [
+              -76.8941,
+              -12.2969
+            ],
+            [
+              -76.8956,
+              -12.2969
+            ],
+            [
+              -76.8956,
+              -12.2984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-019",
+        "nombre": "Lote demostrativo - Lurin 015",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-01-29",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8938,
+              -12.2984
+            ],
+            [
+              -76.8923,
+              -12.2984
+            ],
+            [
+              -76.8923,
+              -12.2969
+            ],
+            [
+              -76.8938,
+              -12.2969
+            ],
+            [
+              -76.8938,
+              -12.2984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-020",
+        "nombre": "Lote demostrativo - Lurin 016",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-01-31",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.901,
+              -12.2966
+            ],
+            [
+              -76.8995,
+              -12.2966
+            ],
+            [
+              -76.8995,
+              -12.2951
+            ],
+            [
+              -76.901,
+              -12.2951
+            ],
+            [
+              -76.901,
+              -12.2966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-021",
+        "nombre": "Lote demostrativo - Lurin 017",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-02-02",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8992,
+              -12.2966
+            ],
+            [
+              -76.8977,
+              -12.2966
+            ],
+            [
+              -76.8977,
+              -12.2951
+            ],
+            [
+              -76.8992,
+              -12.2951
+            ],
+            [
+              -76.8992,
+              -12.2966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-022",
+        "nombre": "Lote demostrativo - Lurin 018",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-02-04",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8974,
+              -12.2966
+            ],
+            [
+              -76.8959,
+              -12.2966
+            ],
+            [
+              -76.8959,
+              -12.2951
+            ],
+            [
+              -76.8974,
+              -12.2951
+            ],
+            [
+              -76.8974,
+              -12.2966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-023",
+        "nombre": "Lote demostrativo - Lurin 019",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-02-06",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8956,
+              -12.2966
+            ],
+            [
+              -76.8941,
+              -12.2966
+            ],
+            [
+              -76.8941,
+              -12.2951
+            ],
+            [
+              -76.8956,
+              -12.2951
+            ],
+            [
+              -76.8956,
+              -12.2966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-024",
+        "nombre": "Lote demostrativo - Lurin 020",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-02-08",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8938,
+              -12.2966
+            ],
+            [
+              -76.8923,
+              -12.2966
+            ],
+            [
+              -76.8923,
+              -12.2951
+            ],
+            [
+              -76.8938,
+              -12.2951
+            ],
+            [
+              -76.8938,
+              -12.2966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-025",
+        "nombre": "Lote demostrativo - Lurin 021",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-02-10",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.901,
+              -12.2948
+            ],
+            [
+              -76.8995,
+              -12.2948
+            ],
+            [
+              -76.8995,
+              -12.2933
+            ],
+            [
+              -76.901,
+              -12.2933
+            ],
+            [
+              -76.901,
+              -12.2948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-026",
+        "nombre": "Lote demostrativo - Lurin 022",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-02-12",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8992,
+              -12.2948
+            ],
+            [
+              -76.8977,
+              -12.2948
+            ],
+            [
+              -76.8977,
+              -12.2933
+            ],
+            [
+              -76.8992,
+              -12.2933
+            ],
+            [
+              -76.8992,
+              -12.2948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-027",
+        "nombre": "Lote demostrativo - Lurin 023",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-02-14",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8974,
+              -12.2948
+            ],
+            [
+              -76.8959,
+              -12.2948
+            ],
+            [
+              -76.8959,
+              -12.2933
+            ],
+            [
+              -76.8974,
+              -12.2933
+            ],
+            [
+              -76.8974,
+              -12.2948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-028",
+        "nombre": "Lote demostrativo - Lurin 024",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-02-16",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8956,
+              -12.2948
+            ],
+            [
+              -76.8941,
+              -12.2948
+            ],
+            [
+              -76.8941,
+              -12.2933
+            ],
+            [
+              -76.8956,
+              -12.2933
+            ],
+            [
+              -76.8956,
+              -12.2948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-029",
+        "nombre": "Lote demostrativo - Lurin 025",
+        "area": 27060,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-02-18",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Lurin",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8938,
+              -12.2948
+            ],
+            [
+              -76.8923,
+              -12.2948
+            ],
+            [
+              -76.8923,
+              -12.2933
+            ],
+            [
+              -76.8938,
+              -12.2933
+            ],
+            [
+              -76.8938,
+              -12.2948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-030",
+        "nombre": "Lote demostrativo - Pachacamac 001",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-02-20",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.891,
+              -12.222
+            ],
+            [
+              -76.8895,
+              -12.222
+            ],
+            [
+              -76.8895,
+              -12.2205
+            ],
+            [
+              -76.891,
+              -12.2205
+            ],
+            [
+              -76.891,
+              -12.222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-031",
+        "nombre": "Lote demostrativo - Pachacamac 002",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-02-22",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8892,
+              -12.222
+            ],
+            [
+              -76.8877,
+              -12.222
+            ],
+            [
+              -76.8877,
+              -12.2205
+            ],
+            [
+              -76.8892,
+              -12.2205
+            ],
+            [
+              -76.8892,
+              -12.222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-032",
+        "nombre": "Lote demostrativo - Pachacamac 003",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-02-24",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8874,
+              -12.222
+            ],
+            [
+              -76.8859,
+              -12.222
+            ],
+            [
+              -76.8859,
+              -12.2205
+            ],
+            [
+              -76.8874,
+              -12.2205
+            ],
+            [
+              -76.8874,
+              -12.222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-033",
+        "nombre": "Lote demostrativo - Pachacamac 004",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-02-26",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8856,
+              -12.222
+            ],
+            [
+              -76.8841,
+              -12.222
+            ],
+            [
+              -76.8841,
+              -12.2205
+            ],
+            [
+              -76.8856,
+              -12.2205
+            ],
+            [
+              -76.8856,
+              -12.222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-034",
+        "nombre": "Lote demostrativo - Pachacamac 005",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-02-28",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8838,
+              -12.222
+            ],
+            [
+              -76.8823,
+              -12.222
+            ],
+            [
+              -76.8823,
+              -12.2205
+            ],
+            [
+              -76.8838,
+              -12.2205
+            ],
+            [
+              -76.8838,
+              -12.222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-035",
+        "nombre": "Lote demostrativo - Pachacamac 006",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-03-02",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.891,
+              -12.2202
+            ],
+            [
+              -76.8895,
+              -12.2202
+            ],
+            [
+              -76.8895,
+              -12.2187
+            ],
+            [
+              -76.891,
+              -12.2187
+            ],
+            [
+              -76.891,
+              -12.2202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-036",
+        "nombre": "Lote demostrativo - Pachacamac 007",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-03-04",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8892,
+              -12.2202
+            ],
+            [
+              -76.8877,
+              -12.2202
+            ],
+            [
+              -76.8877,
+              -12.2187
+            ],
+            [
+              -76.8892,
+              -12.2187
+            ],
+            [
+              -76.8892,
+              -12.2202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-037",
+        "nombre": "Lote demostrativo - Pachacamac 008",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-03-06",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8874,
+              -12.2202
+            ],
+            [
+              -76.8859,
+              -12.2202
+            ],
+            [
+              -76.8859,
+              -12.2187
+            ],
+            [
+              -76.8874,
+              -12.2187
+            ],
+            [
+              -76.8874,
+              -12.2202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-038",
+        "nombre": "Lote demostrativo - Pachacamac 009",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-03-08",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8856,
+              -12.2202
+            ],
+            [
+              -76.8841,
+              -12.2202
+            ],
+            [
+              -76.8841,
+              -12.2187
+            ],
+            [
+              -76.8856,
+              -12.2187
+            ],
+            [
+              -76.8856,
+              -12.2202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-039",
+        "nombre": "Lote demostrativo - Pachacamac 010",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-03-10",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8838,
+              -12.2202
+            ],
+            [
+              -76.8823,
+              -12.2202
+            ],
+            [
+              -76.8823,
+              -12.2187
+            ],
+            [
+              -76.8838,
+              -12.2187
+            ],
+            [
+              -76.8838,
+              -12.2202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-040",
+        "nombre": "Lote demostrativo - Pachacamac 011",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-03-12",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.891,
+              -12.2184
+            ],
+            [
+              -76.8895,
+              -12.2184
+            ],
+            [
+              -76.8895,
+              -12.2169
+            ],
+            [
+              -76.891,
+              -12.2169
+            ],
+            [
+              -76.891,
+              -12.2184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-041",
+        "nombre": "Lote demostrativo - Pachacamac 012",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-03-14",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8892,
+              -12.2184
+            ],
+            [
+              -76.8877,
+              -12.2184
+            ],
+            [
+              -76.8877,
+              -12.2169
+            ],
+            [
+              -76.8892,
+              -12.2169
+            ],
+            [
+              -76.8892,
+              -12.2184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-042",
+        "nombre": "Lote demostrativo - Pachacamac 013",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-03-16",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8874,
+              -12.2184
+            ],
+            [
+              -76.8859,
+              -12.2184
+            ],
+            [
+              -76.8859,
+              -12.2169
+            ],
+            [
+              -76.8874,
+              -12.2169
+            ],
+            [
+              -76.8874,
+              -12.2184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-043",
+        "nombre": "Lote demostrativo - Pachacamac 014",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-03-18",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8856,
+              -12.2184
+            ],
+            [
+              -76.8841,
+              -12.2184
+            ],
+            [
+              -76.8841,
+              -12.2169
+            ],
+            [
+              -76.8856,
+              -12.2169
+            ],
+            [
+              -76.8856,
+              -12.2184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-044",
+        "nombre": "Lote demostrativo - Pachacamac 015",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-03-20",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8838,
+              -12.2184
+            ],
+            [
+              -76.8823,
+              -12.2184
+            ],
+            [
+              -76.8823,
+              -12.2169
+            ],
+            [
+              -76.8838,
+              -12.2169
+            ],
+            [
+              -76.8838,
+              -12.2184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-045",
+        "nombre": "Lote demostrativo - Pachacamac 016",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-03-22",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.891,
+              -12.2166
+            ],
+            [
+              -76.8895,
+              -12.2166
+            ],
+            [
+              -76.8895,
+              -12.2151
+            ],
+            [
+              -76.891,
+              -12.2151
+            ],
+            [
+              -76.891,
+              -12.2166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-046",
+        "nombre": "Lote demostrativo - Pachacamac 017",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-03-24",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8892,
+              -12.2166
+            ],
+            [
+              -76.8877,
+              -12.2166
+            ],
+            [
+              -76.8877,
+              -12.2151
+            ],
+            [
+              -76.8892,
+              -12.2151
+            ],
+            [
+              -76.8892,
+              -12.2166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-047",
+        "nombre": "Lote demostrativo - Pachacamac 018",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-03-26",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8874,
+              -12.2166
+            ],
+            [
+              -76.8859,
+              -12.2166
+            ],
+            [
+              -76.8859,
+              -12.2151
+            ],
+            [
+              -76.8874,
+              -12.2151
+            ],
+            [
+              -76.8874,
+              -12.2166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-048",
+        "nombre": "Lote demostrativo - Pachacamac 019",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-03-28",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8856,
+              -12.2166
+            ],
+            [
+              -76.8841,
+              -12.2166
+            ],
+            [
+              -76.8841,
+              -12.2151
+            ],
+            [
+              -76.8856,
+              -12.2151
+            ],
+            [
+              -76.8856,
+              -12.2166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-049",
+        "nombre": "Lote demostrativo - Pachacamac 020",
+        "area": 27068,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-03-30",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8838,
+              -12.2166
+            ],
+            [
+              -76.8823,
+              -12.2166
+            ],
+            [
+              -76.8823,
+              -12.2151
+            ],
+            [
+              -76.8838,
+              -12.2151
+            ],
+            [
+              -76.8838,
+              -12.2166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-050",
+        "nombre": "Lote demostrativo - Pachacamac 021",
+        "area": 27069,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-04-01",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.891,
+              -12.2148
+            ],
+            [
+              -76.8895,
+              -12.2148
+            ],
+            [
+              -76.8895,
+              -12.2133
+            ],
+            [
+              -76.891,
+              -12.2133
+            ],
+            [
+              -76.891,
+              -12.2148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-051",
+        "nombre": "Lote demostrativo - Pachacamac 022",
+        "area": 27069,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-04-03",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8892,
+              -12.2148
+            ],
+            [
+              -76.8877,
+              -12.2148
+            ],
+            [
+              -76.8877,
+              -12.2133
+            ],
+            [
+              -76.8892,
+              -12.2133
+            ],
+            [
+              -76.8892,
+              -12.2148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-052",
+        "nombre": "Lote demostrativo - Pachacamac 023",
+        "area": 27069,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-04-05",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8874,
+              -12.2148
+            ],
+            [
+              -76.8859,
+              -12.2148
+            ],
+            [
+              -76.8859,
+              -12.2133
+            ],
+            [
+              -76.8874,
+              -12.2133
+            ],
+            [
+              -76.8874,
+              -12.2148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-053",
+        "nombre": "Lote demostrativo - Pachacamac 024",
+        "area": 27069,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-04-07",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8856,
+              -12.2148
+            ],
+            [
+              -76.8841,
+              -12.2148
+            ],
+            [
+              -76.8841,
+              -12.2133
+            ],
+            [
+              -76.8856,
+              -12.2133
+            ],
+            [
+              -76.8856,
+              -12.2148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-054",
+        "nombre": "Lote demostrativo - Pachacamac 025",
+        "area": 27069,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-04-09",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Pachacamac",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8838,
+              -12.2148
+            ],
+            [
+              -76.8823,
+              -12.2148
+            ],
+            [
+              -76.8823,
+              -12.2133
+            ],
+            [
+              -76.8838,
+              -12.2133
+            ],
+            [
+              -76.8838,
+              -12.2148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-055",
+        "nombre": "Lote demostrativo - Chilca 001",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-04-11",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.771,
+              -12.532
+            ],
+            [
+              -76.7695,
+              -12.532
+            ],
+            [
+              -76.7695,
+              -12.5305
+            ],
+            [
+              -76.771,
+              -12.5305
+            ],
+            [
+              -76.771,
+              -12.532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-056",
+        "nombre": "Lote demostrativo - Chilca 002",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-04-13",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7692,
+              -12.532
+            ],
+            [
+              -76.7677,
+              -12.532
+            ],
+            [
+              -76.7677,
+              -12.5305
+            ],
+            [
+              -76.7692,
+              -12.5305
+            ],
+            [
+              -76.7692,
+              -12.532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-057",
+        "nombre": "Lote demostrativo - Chilca 003",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-04-15",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7674,
+              -12.532
+            ],
+            [
+              -76.7659,
+              -12.532
+            ],
+            [
+              -76.7659,
+              -12.5305
+            ],
+            [
+              -76.7674,
+              -12.5305
+            ],
+            [
+              -76.7674,
+              -12.532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-058",
+        "nombre": "Lote demostrativo - Chilca 004",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-04-17",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7656,
+              -12.532
+            ],
+            [
+              -76.7641,
+              -12.532
+            ],
+            [
+              -76.7641,
+              -12.5305
+            ],
+            [
+              -76.7656,
+              -12.5305
+            ],
+            [
+              -76.7656,
+              -12.532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-059",
+        "nombre": "Lote demostrativo - Chilca 005",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-04-19",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7638,
+              -12.532
+            ],
+            [
+              -76.7623,
+              -12.532
+            ],
+            [
+              -76.7623,
+              -12.5305
+            ],
+            [
+              -76.7638,
+              -12.5305
+            ],
+            [
+              -76.7638,
+              -12.532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-060",
+        "nombre": "Lote demostrativo - Chilca 006",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-04-21",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.771,
+              -12.5302
+            ],
+            [
+              -76.7695,
+              -12.5302
+            ],
+            [
+              -76.7695,
+              -12.5287
+            ],
+            [
+              -76.771,
+              -12.5287
+            ],
+            [
+              -76.771,
+              -12.5302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-061",
+        "nombre": "Lote demostrativo - Chilca 007",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-04-23",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7692,
+              -12.5302
+            ],
+            [
+              -76.7677,
+              -12.5302
+            ],
+            [
+              -76.7677,
+              -12.5287
+            ],
+            [
+              -76.7692,
+              -12.5287
+            ],
+            [
+              -76.7692,
+              -12.5302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-062",
+        "nombre": "Lote demostrativo - Chilca 008",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-04-25",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7674,
+              -12.5302
+            ],
+            [
+              -76.7659,
+              -12.5302
+            ],
+            [
+              -76.7659,
+              -12.5287
+            ],
+            [
+              -76.7674,
+              -12.5287
+            ],
+            [
+              -76.7674,
+              -12.5302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-063",
+        "nombre": "Lote demostrativo - Chilca 009",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-04-27",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7656,
+              -12.5302
+            ],
+            [
+              -76.7641,
+              -12.5302
+            ],
+            [
+              -76.7641,
+              -12.5287
+            ],
+            [
+              -76.7656,
+              -12.5287
+            ],
+            [
+              -76.7656,
+              -12.5302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-064",
+        "nombre": "Lote demostrativo - Chilca 010",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-04-29",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7638,
+              -12.5302
+            ],
+            [
+              -76.7623,
+              -12.5302
+            ],
+            [
+              -76.7623,
+              -12.5287
+            ],
+            [
+              -76.7638,
+              -12.5287
+            ],
+            [
+              -76.7638,
+              -12.5302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-065",
+        "nombre": "Lote demostrativo - Chilca 011",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-05-01",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.771,
+              -12.5284
+            ],
+            [
+              -76.7695,
+              -12.5284
+            ],
+            [
+              -76.7695,
+              -12.5269
+            ],
+            [
+              -76.771,
+              -12.5269
+            ],
+            [
+              -76.771,
+              -12.5284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-066",
+        "nombre": "Lote demostrativo - Chilca 012",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-05-03",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7692,
+              -12.5284
+            ],
+            [
+              -76.7677,
+              -12.5284
+            ],
+            [
+              -76.7677,
+              -12.5269
+            ],
+            [
+              -76.7692,
+              -12.5269
+            ],
+            [
+              -76.7692,
+              -12.5284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-067",
+        "nombre": "Lote demostrativo - Chilca 013",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-05-05",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7674,
+              -12.5284
+            ],
+            [
+              -76.7659,
+              -12.5284
+            ],
+            [
+              -76.7659,
+              -12.5269
+            ],
+            [
+              -76.7674,
+              -12.5269
+            ],
+            [
+              -76.7674,
+              -12.5284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-068",
+        "nombre": "Lote demostrativo - Chilca 014",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-05-07",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7656,
+              -12.5284
+            ],
+            [
+              -76.7641,
+              -12.5284
+            ],
+            [
+              -76.7641,
+              -12.5269
+            ],
+            [
+              -76.7656,
+              -12.5269
+            ],
+            [
+              -76.7656,
+              -12.5284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-069",
+        "nombre": "Lote demostrativo - Chilca 015",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-05-09",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7638,
+              -12.5284
+            ],
+            [
+              -76.7623,
+              -12.5284
+            ],
+            [
+              -76.7623,
+              -12.5269
+            ],
+            [
+              -76.7638,
+              -12.5269
+            ],
+            [
+              -76.7638,
+              -12.5284
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-070",
+        "nombre": "Lote demostrativo - Chilca 016",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-05-11",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.771,
+              -12.5266
+            ],
+            [
+              -76.7695,
+              -12.5266
+            ],
+            [
+              -76.7695,
+              -12.5251
+            ],
+            [
+              -76.771,
+              -12.5251
+            ],
+            [
+              -76.771,
+              -12.5266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-071",
+        "nombre": "Lote demostrativo - Chilca 017",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-05-13",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7692,
+              -12.5266
+            ],
+            [
+              -76.7677,
+              -12.5266
+            ],
+            [
+              -76.7677,
+              -12.5251
+            ],
+            [
+              -76.7692,
+              -12.5251
+            ],
+            [
+              -76.7692,
+              -12.5266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-072",
+        "nombre": "Lote demostrativo - Chilca 018",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-05-15",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7674,
+              -12.5266
+            ],
+            [
+              -76.7659,
+              -12.5266
+            ],
+            [
+              -76.7659,
+              -12.5251
+            ],
+            [
+              -76.7674,
+              -12.5251
+            ],
+            [
+              -76.7674,
+              -12.5266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-073",
+        "nombre": "Lote demostrativo - Chilca 019",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-05-17",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7656,
+              -12.5266
+            ],
+            [
+              -76.7641,
+              -12.5266
+            ],
+            [
+              -76.7641,
+              -12.5251
+            ],
+            [
+              -76.7656,
+              -12.5251
+            ],
+            [
+              -76.7656,
+              -12.5266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-074",
+        "nombre": "Lote demostrativo - Chilca 020",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-05-19",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7638,
+              -12.5266
+            ],
+            [
+              -76.7623,
+              -12.5266
+            ],
+            [
+              -76.7623,
+              -12.5251
+            ],
+            [
+              -76.7638,
+              -12.5251
+            ],
+            [
+              -76.7638,
+              -12.5266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-075",
+        "nombre": "Lote demostrativo - Chilca 021",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-05-21",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.771,
+              -12.5248
+            ],
+            [
+              -76.7695,
+              -12.5248
+            ],
+            [
+              -76.7695,
+              -12.5233
+            ],
+            [
+              -76.771,
+              -12.5233
+            ],
+            [
+              -76.771,
+              -12.5248
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-076",
+        "nombre": "Lote demostrativo - Chilca 022",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-05-23",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7692,
+              -12.5248
+            ],
+            [
+              -76.7677,
+              -12.5248
+            ],
+            [
+              -76.7677,
+              -12.5233
+            ],
+            [
+              -76.7692,
+              -12.5233
+            ],
+            [
+              -76.7692,
+              -12.5248
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-077",
+        "nombre": "Lote demostrativo - Chilca 023",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-05-25",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7674,
+              -12.5248
+            ],
+            [
+              -76.7659,
+              -12.5248
+            ],
+            [
+              -76.7659,
+              -12.5233
+            ],
+            [
+              -76.7674,
+              -12.5233
+            ],
+            [
+              -76.7674,
+              -12.5248
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-078",
+        "nombre": "Lote demostrativo - Chilca 024",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-05-27",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7656,
+              -12.5248
+            ],
+            [
+              -76.7641,
+              -12.5248
+            ],
+            [
+              -76.7641,
+              -12.5233
+            ],
+            [
+              -76.7656,
+              -12.5233
+            ],
+            [
+              -76.7656,
+              -12.5248
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-079",
+        "nombre": "Lote demostrativo - Chilca 025",
+        "area": 27036,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-05-29",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Canete",
+        "distrito": "Chilca",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.7638,
+              -12.5248
+            ],
+            [
+              -76.7623,
+              -12.5248
+            ],
+            [
+              -76.7623,
+              -12.5233
+            ],
+            [
+              -76.7638,
+              -12.5233
+            ],
+            [
+              -76.7638,
+              -12.5248
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-080",
+        "nombre": "Lote demostrativo - Cieneguilla 001",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-05-31",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.841,
+              -12.102
+            ],
+            [
+              -76.8395,
+              -12.102
+            ],
+            [
+              -76.8395,
+              -12.1005
+            ],
+            [
+              -76.841,
+              -12.1005
+            ],
+            [
+              -76.841,
+              -12.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-081",
+        "nombre": "Lote demostrativo - Cieneguilla 002",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-06-02",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8392,
+              -12.102
+            ],
+            [
+              -76.8377,
+              -12.102
+            ],
+            [
+              -76.8377,
+              -12.1005
+            ],
+            [
+              -76.8392,
+              -12.1005
+            ],
+            [
+              -76.8392,
+              -12.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-082",
+        "nombre": "Lote demostrativo - Cieneguilla 003",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-06-04",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8374,
+              -12.102
+            ],
+            [
+              -76.8359,
+              -12.102
+            ],
+            [
+              -76.8359,
+              -12.1005
+            ],
+            [
+              -76.8374,
+              -12.1005
+            ],
+            [
+              -76.8374,
+              -12.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-083",
+        "nombre": "Lote demostrativo - Cieneguilla 004",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-06-06",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8356,
+              -12.102
+            ],
+            [
+              -76.8341,
+              -12.102
+            ],
+            [
+              -76.8341,
+              -12.1005
+            ],
+            [
+              -76.8356,
+              -12.1005
+            ],
+            [
+              -76.8356,
+              -12.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-084",
+        "nombre": "Lote demostrativo - Cieneguilla 005",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-06-08",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8338,
+              -12.102
+            ],
+            [
+              -76.8323,
+              -12.102
+            ],
+            [
+              -76.8323,
+              -12.1005
+            ],
+            [
+              -76.8338,
+              -12.1005
+            ],
+            [
+              -76.8338,
+              -12.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-085",
+        "nombre": "Lote demostrativo - Cieneguilla 006",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-06-10",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.841,
+              -12.1002
+            ],
+            [
+              -76.8395,
+              -12.1002
+            ],
+            [
+              -76.8395,
+              -12.0987
+            ],
+            [
+              -76.841,
+              -12.0987
+            ],
+            [
+              -76.841,
+              -12.1002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-086",
+        "nombre": "Lote demostrativo - Cieneguilla 007",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-06-12",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8392,
+              -12.1002
+            ],
+            [
+              -76.8377,
+              -12.1002
+            ],
+            [
+              -76.8377,
+              -12.0987
+            ],
+            [
+              -76.8392,
+              -12.0987
+            ],
+            [
+              -76.8392,
+              -12.1002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-087",
+        "nombre": "Lote demostrativo - Cieneguilla 008",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-06-14",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8374,
+              -12.1002
+            ],
+            [
+              -76.8359,
+              -12.1002
+            ],
+            [
+              -76.8359,
+              -12.0987
+            ],
+            [
+              -76.8374,
+              -12.0987
+            ],
+            [
+              -76.8374,
+              -12.1002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-088",
+        "nombre": "Lote demostrativo - Cieneguilla 009",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-06-16",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8356,
+              -12.1002
+            ],
+            [
+              -76.8341,
+              -12.1002
+            ],
+            [
+              -76.8341,
+              -12.0987
+            ],
+            [
+              -76.8356,
+              -12.0987
+            ],
+            [
+              -76.8356,
+              -12.1002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-089",
+        "nombre": "Lote demostrativo - Cieneguilla 010",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-06-18",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8338,
+              -12.1002
+            ],
+            [
+              -76.8323,
+              -12.1002
+            ],
+            [
+              -76.8323,
+              -12.0987
+            ],
+            [
+              -76.8338,
+              -12.0987
+            ],
+            [
+              -76.8338,
+              -12.1002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-090",
+        "nombre": "Lote demostrativo - Cieneguilla 011",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-06-20",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.841,
+              -12.0984
+            ],
+            [
+              -76.8395,
+              -12.0984
+            ],
+            [
+              -76.8395,
+              -12.0969
+            ],
+            [
+              -76.841,
+              -12.0969
+            ],
+            [
+              -76.841,
+              -12.0984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-091",
+        "nombre": "Lote demostrativo - Cieneguilla 012",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-06-22",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8392,
+              -12.0984
+            ],
+            [
+              -76.8377,
+              -12.0984
+            ],
+            [
+              -76.8377,
+              -12.0969
+            ],
+            [
+              -76.8392,
+              -12.0969
+            ],
+            [
+              -76.8392,
+              -12.0984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-092",
+        "nombre": "Lote demostrativo - Cieneguilla 013",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-06-24",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8374,
+              -12.0984
+            ],
+            [
+              -76.8359,
+              -12.0984
+            ],
+            [
+              -76.8359,
+              -12.0969
+            ],
+            [
+              -76.8374,
+              -12.0969
+            ],
+            [
+              -76.8374,
+              -12.0984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-093",
+        "nombre": "Lote demostrativo - Cieneguilla 014",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-06-26",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8356,
+              -12.0984
+            ],
+            [
+              -76.8341,
+              -12.0984
+            ],
+            [
+              -76.8341,
+              -12.0969
+            ],
+            [
+              -76.8356,
+              -12.0969
+            ],
+            [
+              -76.8356,
+              -12.0984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-094",
+        "nombre": "Lote demostrativo - Cieneguilla 015",
+        "area": 27080,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-06-28",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8338,
+              -12.0984
+            ],
+            [
+              -76.8323,
+              -12.0984
+            ],
+            [
+              -76.8323,
+              -12.0969
+            ],
+            [
+              -76.8338,
+              -12.0969
+            ],
+            [
+              -76.8338,
+              -12.0984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-095",
+        "nombre": "Lote demostrativo - Cieneguilla 016",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-06-30",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.841,
+              -12.0966
+            ],
+            [
+              -76.8395,
+              -12.0966
+            ],
+            [
+              -76.8395,
+              -12.0951
+            ],
+            [
+              -76.841,
+              -12.0951
+            ],
+            [
+              -76.841,
+              -12.0966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-096",
+        "nombre": "Lote demostrativo - Cieneguilla 017",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-07-02",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8392,
+              -12.0966
+            ],
+            [
+              -76.8377,
+              -12.0966
+            ],
+            [
+              -76.8377,
+              -12.0951
+            ],
+            [
+              -76.8392,
+              -12.0951
+            ],
+            [
+              -76.8392,
+              -12.0966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-097",
+        "nombre": "Lote demostrativo - Cieneguilla 018",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-07-04",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8374,
+              -12.0966
+            ],
+            [
+              -76.8359,
+              -12.0966
+            ],
+            [
+              -76.8359,
+              -12.0951
+            ],
+            [
+              -76.8374,
+              -12.0951
+            ],
+            [
+              -76.8374,
+              -12.0966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-098",
+        "nombre": "Lote demostrativo - Cieneguilla 019",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-07-06",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8356,
+              -12.0966
+            ],
+            [
+              -76.8341,
+              -12.0966
+            ],
+            [
+              -76.8341,
+              -12.0951
+            ],
+            [
+              -76.8356,
+              -12.0951
+            ],
+            [
+              -76.8356,
+              -12.0966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-099",
+        "nombre": "Lote demostrativo - Cieneguilla 020",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-07-08",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8338,
+              -12.0966
+            ],
+            [
+              -76.8323,
+              -12.0966
+            ],
+            [
+              -76.8323,
+              -12.0951
+            ],
+            [
+              -76.8338,
+              -12.0951
+            ],
+            [
+              -76.8338,
+              -12.0966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-100",
+        "nombre": "Lote demostrativo - Cieneguilla 021",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "Buscando propietario",
+        "fecha_registro": "2025-07-10",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.841,
+              -12.0948
+            ],
+            [
+              -76.8395,
+              -12.0948
+            ],
+            [
+              -76.8395,
+              -12.0933
+            ],
+            [
+              -76.841,
+              -12.0933
+            ],
+            [
+              -76.841,
+              -12.0948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-101",
+        "nombre": "Lote demostrativo - Cieneguilla 022",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "Propietario por contactar",
+        "fecha_registro": "2025-07-12",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Residencial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8392,
+              -12.0948
+            ],
+            [
+              -76.8377,
+              -12.0948
+            ],
+            [
+              -76.8377,
+              -12.0933
+            ],
+            [
+              -76.8392,
+              -12.0933
+            ],
+            [
+              -76.8392,
+              -12.0948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-102",
+        "nombre": "Lote demostrativo - Cieneguilla 023",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "En negociacion",
+        "fecha_registro": "2025-07-14",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Mixto",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8374,
+              -12.0948
+            ],
+            [
+              -76.8359,
+              -12.0948
+            ],
+            [
+              -76.8359,
+              -12.0933
+            ],
+            [
+              -76.8374,
+              -12.0933
+            ],
+            [
+              -76.8374,
+              -12.0948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-103",
+        "nombre": "Lote demostrativo - Cieneguilla 024",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "En evaluacion",
+        "fecha_registro": "2025-07-16",
+        "desarrollo": "Desarrollo Inmobiliario",
+        "uso": "Industrial",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8356,
+              -12.0948
+            ],
+            [
+              -76.8341,
+              -12.0948
+            ],
+            [
+              -76.8341,
+              -12.0933
+            ],
+            [
+              -76.8356,
+              -12.0933
+            ],
+            [
+              -76.8356,
+              -12.0948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "HU-104",
+        "nombre": "Lote demostrativo - Cieneguilla 025",
+        "area": 27081,
+        "area_unidad": "m2",
+        "estado": "Propuesta de compra",
+        "fecha_registro": "2025-07-18",
+        "desarrollo": "Desarrollo Arquitectonico",
+        "uso": "Residencial de baja densidad",
+        "departamento": "Lima",
+        "provincia": "Lima",
+        "distrito": "Cieneguilla",
+        "fuente": "Datos sinteticos de demostracion; no representa un terreno real",
+        "registro_sintetico": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8338,
+              -12.0948
+            ],
+            [
+              -76.8323,
+              -12.0948
+            ],
+            [
+              -76.8323,
+              -12.0933
+            ],
+            [
+              -76.8338,
+              -12.0933
+            ],
+            [
+              -76.8338,
+              -12.0948
+            ]
+          ]
+        ]
+      }
     }
   ]
 }

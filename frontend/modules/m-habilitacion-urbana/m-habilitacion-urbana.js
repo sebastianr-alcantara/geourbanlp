@@ -13,6 +13,10 @@ const baseLayer = new ol.layer.Tile({
     source: new ol.source.OSM()
 });
 
+const terrenosSource = new ol.source.Vector();
+const terrenosLayer = new ol.layer.Vector({
+    source: terrenosSource
+});
 
 const drawingSource =
     new ol.source.Vector();
@@ -160,6 +164,10 @@ let cesiumViewerToken = null;
 let cesiumLoadPromise = null;
 let activeBasemap = "osm";
 const externalLayers = [];
+const reportTableBody = document.getElementById("report-table-body");
+let reportRecords = [];
+const selectedReportFeatures = new Set();
+const reportFeatureOriginalStyles = new Map();
 const millisecondsPerDay = 24 * 60 * 60 * 1000;
 let timelineEnabled = false;
 const categoryPalette = [
@@ -416,6 +424,11 @@ function openPanel(panelName) {
             "closed"
         );
 
+    viewerPanel.classList.toggle(
+        "reports-wide",
+        panelName === "reports"
+    );
+
     document
         .querySelectorAll(
             ".panel-section"
@@ -498,6 +511,11 @@ document
             viewerPanel.classList
                 .add(
                     "closed"
+                );
+
+            viewerPanel.classList
+                .remove(
+                    "reports-wide"
                 );
 
             toolButtons.forEach(
@@ -1277,6 +1295,192 @@ function renderPlazaResults(query) {
         `Se encontraron ${matches.length} plazas. Selecciona una para ubicarla en el mapa.`;
 }
 
+function getReportFeatureValue(feature, field) {
+    const value = feature.get(field);
+    return value === undefined || value === null || value === ""
+        ? "-"
+        : String(value);
+}
+
+function getReportRecords() {
+    return externalLayers.flatMap(entry =>
+        entry.features
+            .filter(feature => {
+                const geometry = feature.getGeometry();
+                return geometry &&
+                    ["Polygon", "MultiPolygon"].includes(geometry.getType());
+            })
+            .map(feature => ({entry, feature}))
+    );
+}
+
+function updateReportPolygonVisibility() {
+    const isolateSelection = selectedReportFeatures.size > 0;
+    externalLayers.forEach(({features}) => {
+        features.forEach(feature => {
+            const geometry = feature.getGeometry();
+            if (!geometry || !["Polygon", "MultiPolygon"].includes(geometry.getType())) {
+                return;
+            }
+
+            if (isolateSelection && !selectedReportFeatures.has(feature)) {
+                if (!reportFeatureOriginalStyles.has(feature)) {
+                    reportFeatureOriginalStyles.set(feature, feature.getStyle());
+                }
+                feature.setStyle([]);
+            } else if (reportFeatureOriginalStyles.has(feature)) {
+                feature.setStyle(reportFeatureOriginalStyles.get(feature));
+                reportFeatureOriginalStyles.delete(feature);
+            }
+        });
+    });
+}
+
+function updateReportKpis(records) {
+    let totalAreaHectares = 0;
+    let negotiationCount = 0;
+    let purchasedCount = 0;
+
+    records.forEach(({feature}) => {
+        const areaValue = feature.get("area");
+        const area = Number(areaValue);
+        const areaUnit = String(feature.get("area_unidad") || "").toLowerCase();
+        if (areaValue !== undefined && areaValue !== null && areaValue !== "" && Number.isFinite(area)) {
+            if (areaUnit === "m2" || areaUnit === "m²") {
+                totalAreaHectares += area / 10000;
+            } else if (areaUnit === "ha") {
+                totalAreaHectares += area;
+            }
+        }
+
+        const status = String(feature.get("estado") || "").toLowerCase();
+        if (status.includes("negoci")) {
+            negotiationCount += 1;
+        }
+        if (status.includes("comprad")) {
+            purchasedCount += 1;
+        }
+    });
+
+    document.getElementById("kpi-terrenos").textContent = String(records.length);
+    document.getElementById("kpi-area").textContent =
+        `${new Intl.NumberFormat("es-PE", {maximumFractionDigits: 1}).format(totalAreaHectares)} ha`;
+    document.getElementById("kpi-negociacion").textContent = String(negotiationCount);
+    document.getElementById("kpi-comprados").textContent = String(purchasedCount);
+}
+
+function renderReportTable() {
+    reportRecords = getReportRecords();
+    const availableFeatures = new Set(reportRecords.map(({feature}) => feature));
+    selectedReportFeatures.forEach(feature => {
+        if (!availableFeatures.has(feature)) {
+            selectedReportFeatures.delete(feature);
+        }
+    });
+    reportFeatureOriginalStyles.forEach((style, feature) => {
+        if (!availableFeatures.has(feature)) {
+            feature.setStyle(style);
+            reportFeatureOriginalStyles.delete(feature);
+        }
+    });
+    updateReportPolygonVisibility();
+    reportTableBody.replaceChildren();
+    updateReportKpis(reportRecords);
+
+    if (reportRecords.length === 0) {
+        const row = reportTableBody.insertRow();
+        const cell = row.insertCell();
+        cell.colSpan = 10;
+        cell.textContent = "No hay polígonos cargados para mostrar.";
+        return;
+    }
+
+    reportRecords.forEach(({feature}, index) => {
+        const row = reportTableBody.insertRow();
+        row.dataset.reportIndex = String(index);
+
+        const code = getReportFeatureValue(feature, "codigo");
+        const isSelected = selectedReportFeatures.has(feature);
+        row.classList.toggle("is-selected", isSelected);
+        const codeCell = row.insertCell();
+        const locateButton = document.createElement("button");
+        locateButton.className = "report-record-button";
+        locateButton.type = "button";
+        locateButton.textContent = code;
+        locateButton.setAttribute(
+            "aria-label",
+            `Seleccionar terreno ${code} para mostrar en el mapa`
+        );
+        locateButton.setAttribute("aria-pressed", String(isSelected));
+        codeCell.append(locateButton);
+
+        const area = feature.get("area");
+        const areaText = typeof area === "number"
+            ? `${new Intl.NumberFormat("es-PE").format(area)} ${feature.get("area_unidad") || ""}`.trim()
+            : getReportFeatureValue(feature, "area");
+        const values = [
+            getReportFeatureValue(feature, "nombre"),
+            getReportFeatureValue(feature, "departamento"),
+            getReportFeatureValue(feature, "provincia"),
+            getReportFeatureValue(feature, "distrito"),
+            areaText,
+            getReportFeatureValue(feature, "estado"),
+            getReportFeatureValue(feature, "desarrollo"),
+            getReportFeatureValue(feature, "fecha_registro"),
+            getReportFeatureValue(feature, "uso")
+        ];
+
+        values.forEach(value => {
+            const cell = row.insertCell();
+            cell.textContent = value;
+        });
+    });
+}
+
+reportTableBody.addEventListener("click", event => {
+    const row = event.target.closest("tr[data-report-index]");
+    if (!row) {
+        return;
+    }
+
+    const record = reportRecords[Number(row.dataset.reportIndex)];
+    if (!record) {
+        return;
+    }
+
+    const {feature} = record;
+    const isSelected = !selectedReportFeatures.has(feature);
+    if (isSelected) {
+        selectedReportFeatures.add(feature);
+    } else {
+        selectedReportFeatures.delete(feature);
+    }
+
+    row.classList.toggle("is-selected", isSelected);
+    const locateButton = row.querySelector(".report-record-button");
+    if (locateButton) {
+        locateButton.setAttribute("aria-pressed", String(isSelected));
+    }
+    updateReportPolygonVisibility();
+
+    const selectedRecords = reportRecords.filter(({feature: reportFeature}) =>
+        selectedReportFeatures.has(reportFeature)
+    );
+    if (selectedRecords.length === 0) {
+        locationSource.clear();
+        placeSearchStatus.textContent = "No hay terrenos seleccionados.";
+        return;
+    }
+
+    const selectedFeature = selectedRecords.length === 1
+        ? selectedRecords[0].feature
+        : null;
+    const label = selectedFeature
+        ? String(selectedFeature.get("nombre") || selectedFeature.get("codigo") || "Terreno")
+        : `${selectedRecords.length} terrenos`;
+    showTerrainsOnMap(selectedRecords, label);
+});
+
 function getTerrainSearchRecords(query) {
     const normalizedQuery = normalizePlaceSearchText(query);
     return externalLayers.flatMap(entry =>
@@ -1312,38 +1516,50 @@ function includeTerrainInTimeline(feature) {
     updateTimelineFilter();
 }
 
-function showTerrainOnMap(entry, feature, label) {
-    const geometry = feature.getGeometry();
-    if (!geometry) {
-        placeSearchStatus.textContent = `El terreno "${label}" no tiene geometría para mostrar.`;
+function showTerrainsOnMap(records, label) {
+    const recordsWithGeometry = records.filter(({feature}) => {
+        const geometry = feature.getGeometry();
+        return geometry && !ol.extent.isEmpty(geometry.getExtent());
+    });
+    if (recordsWithGeometry.length === 0) {
+        placeSearchStatus.textContent = records.length === 1
+            ? `El terreno "${label}" no tiene geometría para mostrar.`
+            : "Los terrenos seleccionados no tienen geometrías válidas para mostrar.";
         return;
     }
 
     if (activeBasemap === "3d") {
         showOsmBasemap();
     }
-    entry.layer.setVisible(true);
+    const extent = ol.extent.createEmpty();
+    recordsWithGeometry.forEach(({entry, feature}) => {
+        entry.layer.setVisible(true);
+        if (entry.applicationLayerKey) {
+            const checkbox = document.querySelector(
+                `[data-layer="${entry.applicationLayerKey}"]`
+            );
+            if (checkbox) {
+                checkbox.checked = true;
+            }
+        }
+        ol.extent.extend(extent, feature.getGeometry().getExtent());
+        includeTerrainInTimeline(feature);
+    });
     renderManagedLayers();
     updateLegend();
-    includeTerrainInTimeline(feature);
-
-    const extent = geometry.getExtent();
-    if (ol.extent.isEmpty(extent)) {
-        placeSearchStatus.textContent = `El terreno "${label}" no tiene una extensión válida.`;
-        return;
-    }
-
-    const coordinate = ol.extent.getCenter(extent);
     locationSource.clear();
-    locationSource.addFeature(new ol.Feature({
-        geometry: new ol.geom.Point(coordinate)
-    }));
     map.getView().fit(extent, {
         padding: [40, 40, 40, 40],
         maxZoom: 17,
         duration: 600
     });
-    placeSearchStatus.textContent = `Terreno mostrado en el mapa: ${label}.`;
+    placeSearchStatus.textContent = recordsWithGeometry.length === 1
+        ? `Terreno mostrado en el mapa: ${label}.`
+        : `Se muestran ${recordsWithGeometry.length} terrenos seleccionados en el mapa.`;
+}
+
+function showTerrainOnMap(entry, feature, label) {
+    showTerrainsOnMap([{entry, feature}], label);
 }
 
 function renderTerrainResults(query) {
@@ -1430,20 +1646,45 @@ updatePlaceSearchMode();
 /* LAYER VISIBILITY      */
 /* ===================== */
 
-/*
-    Connect your real PostGIS/API layers
-    here later.
+const layerTabs = Array.from(
+    document.querySelectorAll('#panel-layers [role="tab"]')
+);
 
-    Example:
+function activateLayerTab(activeTab) {
+    layerTabs.forEach(tab => {
+        const isActive = tab === activeTab;
+        tab.setAttribute("aria-selected", String(isActive));
+        tab.tabIndex = isActive ? 0 : -1;
+        document.getElementById(tab.getAttribute("aria-controls")).hidden = !isActive;
+    });
+}
 
-    const applicationLayers = {
-        terrenos: terrenosLayer,
-        zonificacion: zonificacionLayer,
-        vias: viasLayer
-    };
-*/
+layerTabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => activateLayerTab(tab));
+    tab.addEventListener("keydown", event => {
+        let nextIndex;
+        if (event.key === "ArrowRight") {
+            nextIndex = (index + 1) % layerTabs.length;
+        } else if (event.key === "ArrowLeft") {
+            nextIndex = (index - 1 + layerTabs.length) % layerTabs.length;
+        } else if (event.key === "Home") {
+            nextIndex = 0;
+        } else if (event.key === "End") {
+            nextIndex = layerTabs.length - 1;
+        } else {
+            return;
+        }
 
-const applicationLayers = {};
+        event.preventDefault();
+        const nextTab = layerTabs[nextIndex];
+        activateLayerTab(nextTab);
+        nextTab.focus();
+    });
+});
+
+const applicationLayers = {
+    terrenos: terrenosLayer
+};
 
 
 document
@@ -1467,10 +1708,10 @@ document
                         return;
                     }
 
-
                     layer.setVisible(
                         checkbox.checked
                     );
+                    updateLegend();
                 }
             );
         }
@@ -1944,6 +2185,7 @@ function renderManagedLayerGroup(container, entries, emptyMessage) {
         removeButton.addEventListener("click", () => {
             map.removeLayer(entry.layer);
             externalLayers.splice(externalLayers.indexOf(entry), 1);
+            renderReportTable();
             renderManagedLayers();
             renderSymbologyControls();
             updateLegend();
@@ -2006,7 +2248,13 @@ function renderCategoryEditor(entry, container) {
 }
 
 function applyVectorCategories(entry) {
-    entry.features.forEach(feature => feature.setStyle(undefined));
+    entry.features.forEach(feature => {
+        if (reportFeatureOriginalStyles.has(feature)) {
+            feature.setStyle(reportFeatureOriginalStyles.get(feature));
+            reportFeatureOriginalStyles.delete(feature);
+        }
+        feature.setStyle(undefined);
+    });
     entry.styleCache = new Map();
     entry.categories.forEach(category => {
         entry.styleCache.set(category.value, createCategoryStyle(category.color));
@@ -2019,6 +2267,7 @@ function applyVectorCategories(entry) {
             : String(rawValue);
         return entry.styleCache.get(value) || createCategoryStyle("#547C8A");
     });
+    updateReportPolygonVisibility();
     updateLegend();
 }
 
@@ -2231,7 +2480,8 @@ function registerExternalLayer({
     layerName = "",
     serviceUrl = "",
     group = "files",
-    subgroup = ""
+    subgroup = "",
+    applicationLayerKey = ""
 }) {
     const entry = {
         id: `external-layer-${Date.now()}-${externalLayers.length}`,
@@ -2243,11 +2493,13 @@ function registerExternalLayer({
         serviceUrl,
         group,
         subgroup,
+        applicationLayerKey,
         field: "",
         categories: [],
         styleCache: new Map()
     };
     externalLayers.push(entry);
+    renderReportTable();
     map.addLayer(layer);
     renderManagedLayers();
     renderSymbologyControls();
@@ -2256,9 +2508,9 @@ function registerExternalLayer({
     return entry;
 }
 
-async function loadExampleGeoJson() {
+async function loadTerrainData() {
     if (window.location.protocol === "file:") {
-        setServiceStatus("Sirve el proyecto por HTTP para cargar los datos GeoJSON.");
+        setServiceStatus("Sirve el proyecto por HTTP para cargar los datos locales de terrenos.");
         return;
     }
 
@@ -2282,19 +2534,19 @@ async function loadExampleGeoJson() {
             throw new Error("El archivo GeoJSON no contiene entidades para mostrar.");
         }
 
-        const layer = new ol.layer.Vector({
-            source: new ol.source.Vector({features})
-        });
+        terrenosSource.addFeatures(features);
         registerExternalLayer({
-            name: "Datos de habilitación urbana",
-            type: "GeoJSON",
-            layer,
+            name: "Terrenos de Interés",
+            type: "application",
+            layer: terrenosLayer,
             features,
-            group: "files"
+            group: "portales",
+            subgroup: "inmobiliario",
+            applicationLayerKey: "terrenos"
         });
-        setServiceStatus(`Se cargaron ${features.length} entidades GeoJSON.`);
+        setServiceStatus(`Se cargaron ${features.length} terrenos de interés desde los datos locales.`);
     } catch (error) {
-        setServiceStatus(`No se pudieron cargar los datos GeoJSON: ${error.message}`);
+        setServiceStatus(`No se pudieron cargar los datos locales de Terrenos de Interés: ${error.message}`);
     }
 }
 
@@ -2515,7 +2767,8 @@ document.getElementById("spatial-file").addEventListener("change", async event =
 renderManagedLayers();
 renderSymbologyControls();
 updateLegend();
-loadExampleGeoJson();
+renderReportTable();
+loadTerrainData();
 
 
 

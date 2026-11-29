@@ -89,13 +89,17 @@
                 <div class="viewer-panel-content">
                     <section id="panel-layers" class="panel-section">
                         <div class="panel-section-description">Activa o desactiva la información visible en el mapa.</div>
-                        <details class="layer-group layer-group-parent">
-                            <summary class="layer-group-title">Los Portales</summary>
-                            <details class="layer-subgroup">
+                        <div class="layer-tabs" role="tablist" aria-label="Secciones del panel de capas">
+                            <button id="layer-tab-portales" class="layer-tab" type="button" role="tab" aria-selected="true" aria-controls="layer-panel-portales" tabindex="0">Los Portales</button>
+                            <button id="layer-tab-information" class="layer-tab" type="button" role="tab" aria-selected="false" aria-controls="layer-panel-information" tabindex="-1">Información Base</button>
+                            <button id="layer-tab-basemap" class="layer-tab" type="button" role="tab" aria-selected="false" aria-controls="layer-panel-basemap" tabindex="-1">Mapa Base</button>
+                        </div>
+                        <div id="layer-panel-portales" class="layer-group layer-tab-panel" role="tabpanel" aria-labelledby="layer-tab-portales" tabindex="0">
+                            <details class="layer-subgroup" open>
                                 <summary class="layer-subgroup-title">Desarrollo Inmobiliario</summary>
                                 <label class="layer-item">
                                     <input type="checkbox" data-layer="terrenos" checked>
-                                    <span>Terrenos de interés</span>
+                                    <span>Terrenos de Interés</span>
                                 </label>
                                 <label class="layer-item">
                                     <input type="checkbox" data-layer="prospeccion">
@@ -106,7 +110,7 @@
                                     <span>Terrenos comprados</span>
                                 </label>
                             </details>
-                            <details class="layer-subgroup">
+                            <details class="layer-subgroup" open>
                                 <summary class="layer-subgroup-title">Desarrollo Arquitectónico</summary>
                                 <label class="layer-item">
                                     <input type="checkbox" data-layer="zonificacion">
@@ -121,25 +125,23 @@
                                     <span>Afectaciones</span>
                                 </label>
                             </details>
-                        </details>
-                        <details class="layer-group layer-group-parent">
-                            <summary class="layer-group-title">Información Base</summary>
-                            <details class="layer-subgroup">
+                        </div>
+                        <div id="layer-panel-information" class="layer-group layer-tab-panel" role="tabpanel" aria-labelledby="layer-tab-information" tabindex="0" hidden>
+                            <details class="layer-subgroup" open>
                                 <summary class="layer-subgroup-title">Capas de servicios WFS/WMS</summary>
                                 <div id="managed-service-layers" class="managed-layer-list">
                                     <p class="empty-layer-message">Conecta un servicio desde la herramienta Servicios para agregar capas base.</p>
                                 </div>
                             </details>
-                            <details class="layer-subgroup">
+                            <details class="layer-subgroup" open>
                                 <summary class="layer-subgroup-title">Capas GeoJSON/KML/KMZ</summary>
                                 <div id="managed-file-layers" class="managed-layer-list">
                                     <p class="empty-layer-message">Las capas GeoJSON, KML y KMZ aparecerán aquí.</p>
                                 </div>
                                 <div id="file-layer-controls" class="file-layer-controls"></div>
                             </details>
-                        </details>
-                        <details class="layer-group layer-group-parent">
-                            <summary class="layer-group-title">Mapa Base</summary>
+                        </div>
+                        <div id="layer-panel-basemap" class="layer-group layer-tab-panel" role="tabpanel" aria-labelledby="layer-tab-basemap" tabindex="0" hidden>
                             <div class="basemap-group-content">
                                 <p class="panel-section-description">Selecciona el mapa base. Google Maps requiere una clave API y Cesium ion un token. CesiumJS es software libre bajo licencia Apache 2.0. Las claves no se guardan; restringe la clave de Google por dominio.</p>
                                 <div class="basemap-options" role="group" aria-label="Seleccionar mapa base">
@@ -158,7 +160,7 @@
                                 </div>
                                 <p id="basemap-status" class="basemap-status" role="status" aria-live="polite">OpenStreetMap es el mapa base predeterminado.</p>
                             </div>
-                        </details>
+                        </div>
                     </section>
 
                     <section id="panel-services" class="panel-section">
@@ -278,6 +280,26 @@
                             <article class="kpi-card"><span>Área evaluada</span><strong id="kpi-area">0 ha</strong></article>
                             <article class="kpi-card"><span>En negociación</span><strong id="kpi-negociacion">0</strong></article>
                             <article class="kpi-card"><span>Comprados</span><strong id="kpi-comprados">0</strong></article>
+                        </div>
+                        <div class="report-table-scroll" role="region" aria-label="Terrenos disponibles; selecciona uno o varios registros para ubicarlos en el mapa" tabindex="0">
+                            <table class="report-table">
+                                <caption>Terrenos (selecciona uno o varios códigos para ubicarlos en el mapa)</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Código</th>
+                                        <th scope="col">Nombre</th>
+                                        <th scope="col">Departamento</th>
+                                        <th scope="col">Provincia</th>
+                                        <th scope="col">Distrito</th>
+                                        <th scope="col">Área</th>
+                                        <th scope="col">Estado</th>
+                                        <th scope="col">Desarrollo</th>
+                                        <th scope="col">Fecha de registro</th>
+                                        <th scope="col">Uso</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="report-table-body"></tbody>
+                            </table>
                         </div>
                         <button id="btn-open-report" class="panel-primary" type="button">Ver reporte completo</button>
                     </section>

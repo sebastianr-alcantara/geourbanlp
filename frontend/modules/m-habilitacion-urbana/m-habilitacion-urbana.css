@@ -335,6 +335,21 @@ button {
     border-right: 0;
 }
 
+.viewer .viewer-body .viewer-panel.reports-wide {
+    --panel-width: 27rem;
+}
+
+@media (max-width: 48rem) {
+    .viewer .viewer-body .viewer-panel.reports-wide {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: var(--toolbar-width);
+        z-index: 40;
+        --panel-width: min(27rem, calc(100vw - var(--toolbar-width)));
+    }
+}
+
 
 .viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-header {
     min-width:
@@ -445,15 +460,51 @@ button {
 /* LAYERS                */
 /* ===================== */
 
-.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-group-parent {
-    margin-top: 0.75rem;
-    padding-bottom: 0.75rem;
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.25rem;
+    margin: 0.75rem 0 1rem;
+    padding: 0.25rem;
+    border: 1px solid var(--colour-border-subtle);
+    border-radius: var(--radius-md);
+    background: var(--colour-surface-secondary);
+}
 
-    border-bottom: 1px solid var(--colour-border-subtle);
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-tab {
+    min-width: 0;
+    padding: 0.5rem 0.25rem;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--colour-text-secondary);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-tab[aria-selected="true"] {
+    background: var(--colour-surface);
+    color: var(--colour-primary);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-tab:focus-visible {
+    outline: 2px solid var(--colour-focus);
+    outline-offset: 2px;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-tab-panel {
+    min-width: 0;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-tab-panel[hidden] {
+    display: none;
 }
 
 
-.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-group-title,
 .viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-subgroup-title {
     display: flex;
     align-items: center;
@@ -465,16 +516,6 @@ button {
     color: var(--colour-text-tertiary);
     cursor: pointer;
     list-style: none;
-}
-
-
-.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section.active#panel-layers .layer-group-title {
-    color: var(--colour-primary);
-
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05rem;
 }
 
 
@@ -1122,6 +1163,82 @@ button {
 
     font-size:
         1.125rem;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table-scroll {
+    width: 100%;
+    margin-top: 0.75rem;
+    max-height: min(45vh, 30rem);
+    overflow: auto;
+    border: 1px solid var(--colour-border-subtle);
+    border-radius: var(--radius-md);
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table {
+    width: max-content;
+    min-width: 70rem;
+    border-collapse: collapse;
+    color: var(--colour-text-primary);
+    font-size: 0.6875rem;
+    text-align: left;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table caption {
+    padding: 0.65rem 0.75rem;
+    background: var(--colour-surface-secondary);
+    color: var(--colour-text-secondary);
+    font-weight: 700;
+    text-align: left;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table th,
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table td {
+    padding: 0.65rem 0.75rem;
+    border-top: 1px solid var(--colour-border-subtle);
+    white-space: nowrap;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--colour-surface-secondary);
+    color: var(--colour-text-secondary);
+    font-weight: 700;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table tbody tr {
+    cursor: pointer;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table tbody tr:hover {
+    background: var(--colour-surface-hover);
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table tbody tr.is-selected,
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table tbody tr.is-selected:hover {
+    background: var(--colour-surface-secondary);
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-table tbody tr.is-selected .report-record-button {
+    color: var(--colour-accent);
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-record-button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--colour-primary);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.viewer .viewer-body .viewer-panel#viewer-panel .viewer-panel-content .panel-section#panel-reports .report-record-button:focus-visible {
+    outline: 2px solid var(--colour-focus);
+    outline-offset: 2px;
 }
 
 
